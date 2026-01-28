@@ -1,0 +1,6 @@
+.env/*
+.vscode/*
+outputs/*
+phame/rag_utils/__pycache__/*
+requirements.txt
+set_portkey_env_var.sh

@@ -1,0 +1,18 @@
+name: phame
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.10
+  - pip
+  - pip:
+      - chromadb
+      - langchain_community
+      - langchain-core
+      - langchain-openai
+      - langgraph
+      - portkey_ai
+      - pypdf
+      - sentence-transformers
+      - tqdm
+
+
